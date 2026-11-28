@@ -15,7 +15,7 @@ import numpy as np
 
 ##############################
 path = "."
-anio = 2025
+anio = 2026
 goal = 20000
 flecha = True  # Activado para mostrar la comparación
 bajar = True
@@ -32,6 +32,7 @@ colores = {
     '2023': '#3504c9',
     '2024': '#9b48a8',
     '2025': '#ffa400',
+    '2026': '#464e56',
 }
 ##############################
 
