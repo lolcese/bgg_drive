@@ -9,8 +9,6 @@ import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 import pandas as pd
 import os
-import re
-from urllib.request import urlopen
 import numpy as np
 
 ##############################
@@ -36,26 +34,18 @@ colores = {
 }
 ##############################
 
-######### Baja una página
-def baja_pagina(url):
-    try:
-        page = urlopen(url)
-        html_bytes = page.read()
-        html = html_bytes.decode("utf-8")
-        return html
-    except:
-        return "Error"
-
 ######### Lee información de BGG
 def lee_pagina():
     url = "https://boardgamegeek.com/support/randomblurb"
-    text = baja_pagina(url)
-    if text == "Error" or text is None:
-        return None
     try:
-        supporters = re.search('"numsupporters":"(.*?)"', text)[1]
+        session = requests.Session()
+        session.headers["User-Agent"] = "lolcese-ec11067f6073"
+        resp = session.get(url, timeout=30)
+        resp.raise_for_status()
+        data = resp.json()
+        supporters = int(data["thermometer"]["numsupporters"])  # cached ~5 min
         return supporters
-    except:
+    except Exception:
         return None
 
 if bajar:
