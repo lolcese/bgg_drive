@@ -36,7 +36,7 @@ colores = {
 
 ######### Lee información de BGG
 def lee_pagina():
-    url = "https://boardgamegeek.com/support/randomblurb"
+    url = "https://api.geekdo.com/api/supportblurb/random"
     try:
         session = requests.Session()
         session.headers["User-Agent"] = "lolcese-ec11067f6073"
@@ -69,8 +69,8 @@ try:
 except FileNotFoundError:
     pass
 
-max_historic_val = 0
-best_historic_year = ""
+prev_year_val = None
+prev_year = str(anio - 1)
 
 fig, ax1 = plt.subplots(figsize=(6, 5))
 fig.suptitle(f"BGG Supporter drive {anio}")
@@ -116,8 +116,8 @@ for an in range(2015, anio+1):
     max_supporters = max(supporters) 
 
     # --- LÓGICA DE COMPARACIÓN ---
-    # Si no es el año actual, buscamos si hay datos cerca del momento actual (+/- 10 min)
-    if an != anio and target_date_norm is not None:
+    # Buscamos si hay datos del año anterior cerca del momento actual (+/- 10 min)
+    if an == anio - 1 and target_date_norm is not None:
         # Convertimos a Series para facilitar búsqueda
         s_dates = pd.Series(dates)
         s_supp = pd.Series(supporters)
@@ -129,11 +129,7 @@ for an in range(2015, anio+1):
         if mask.any():
             # Si hay coincidencias, tomamos el valor del punto más cercano temporalmente
             idx_closest = time_diff.idxmin()
-            val_at_moment = s_supp.iloc[idx_closest]
-            
-            if val_at_moment > max_historic_val:
-                max_historic_val = val_at_moment
-                best_historic_year = str(an)
+            prev_year_val = s_supp.iloc[idx_closest]
 
     # --- GRAFICAR ---
     if an == anio:
@@ -146,11 +142,11 @@ for an in range(2015, anio+1):
             # Construir texto de la etiqueta
             label_text = f"{last_supporter}"
             
-            # Si encontramos un histórico comparable, agregamos la info
-            if max_historic_val > 0:
-                diff = last_supporter - max_historic_val
+            # Si encontramos un dato comparable del año anterior, agregamos la info
+            if prev_year_val is not None:
+                diff = last_supporter - prev_year_val
                 signo = "+" if diff >= 0 else ""
-                label_text += f"\nvs {best_historic_year}:{signo}{diff}"
+                label_text += f"\nvs {prev_year}:{signo}{diff}"
 
             # Lógica de dirección de la flecha según el día
             day_num = last_date.day
@@ -189,6 +185,7 @@ fig.text(x=0.5, y=0.01, s=f"Generated on {datetime.now(timezone.utc).strftime('%
 plt.savefig(f"bgg_{anio}.png", dpi=200)
 plt.close('all')
 
-os.system(f"git add bgg_{anio}.png")
+os.system(f"git add bgg_{anio}.png drive_{anio}.dat")
 os.system('git commit -m "Imagen actualizada automáticamente"')
 os.system("git push")
+

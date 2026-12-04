@@ -1,0 +1,1436 @@
+[main b029c810] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a783fbe6..b029c810  main -> main
+[main 828ca682] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   b029c810..828ca682  main -> main
+[main cae7409f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   828ca682..cae7409f  main -> main
+[main 07b87ba1] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   cae7409f..07b87ba1  main -> main
+[main 8310c111] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   07b87ba1..8310c111  main -> main
+[main 98d50608] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   8310c111..98d50608  main -> main
+[main 84585f42] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   98d50608..84585f42  main -> main
+[main 8f508136] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   84585f42..8f508136  main -> main
+[main c771b8eb] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   8f508136..c771b8eb  main -> main
+[main f3e6866b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c771b8eb..f3e6866b  main -> main
+[main a9a33be6] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   f3e6866b..a9a33be6  main -> main
+[main 2207bb29] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a9a33be6..2207bb29  main -> main
+[main 2cad624e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2207bb29..2cad624e  main -> main
+[main 54bc5a00] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2cad624e..54bc5a00  main -> main
+[main 48187cad] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   54bc5a00..48187cad  main -> main
+[main c7b841f6] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   48187cad..c7b841f6  main -> main
+[main 0826df1d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c7b841f6..0826df1d  main -> main
+[main 03fc6c72] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0826df1d..03fc6c72  main -> main
+[main 1a5deecc] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   03fc6c72..1a5deecc  main -> main
+[main e8fce63d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1a5deecc..e8fce63d  main -> main
+[main 4ec474ec] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e8fce63d..4ec474ec  main -> main
+[main 004de2ca] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   4ec474ec..004de2ca  main -> main
+[main 1ab082b8] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   004de2ca..1ab082b8  main -> main
+[main c52b29f3] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1ab082b8..c52b29f3  main -> main
+[main e74cef0a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c52b29f3..e74cef0a  main -> main
+[main df839ee7] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e74cef0a..df839ee7  main -> main
+[main 78ab7612] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   df839ee7..78ab7612  main -> main
+[main 8eb14a07] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   78ab7612..8eb14a07  main -> main
+[main 872b62c4] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   8eb14a07..872b62c4  main -> main
+[main 912d4385] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   872b62c4..912d4385  main -> main
+[main 5f830aa2] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   912d4385..5f830aa2  main -> main
+[main b4ec85bb] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   5f830aa2..b4ec85bb  main -> main
+[main eff45dd2] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   b4ec85bb..eff45dd2  main -> main
+[main 2fc9fa91] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   eff45dd2..2fc9fa91  main -> main
+[main e6ab856c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2fc9fa91..e6ab856c  main -> main
+[main aaa1be2c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e6ab856c..aaa1be2c  main -> main
+[main 1a9a4920] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   aaa1be2c..1a9a4920  main -> main
+[main 5ea48cee] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1a9a4920..5ea48cee  main -> main
+[main 465b0065] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   5ea48cee..465b0065  main -> main
+[main 9492a871] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   465b0065..9492a871  main -> main
+[main 673a9bfc] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9492a871..673a9bfc  main -> main
+[main cd1204bd] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   673a9bfc..cd1204bd  main -> main
+[main 2e42b97e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   cd1204bd..2e42b97e  main -> main
+[main 236db9be] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2e42b97e..236db9be  main -> main
+[main 989dc4ef] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   236db9be..989dc4ef  main -> main
+[main df56e1a8] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   989dc4ef..df56e1a8  main -> main
+[main 694a66bb] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   df56e1a8..694a66bb  main -> main
+[main 6c68fece] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   694a66bb..6c68fece  main -> main
+[main 3e55c3e0] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   6c68fece..3e55c3e0  main -> main
+[main bebced90] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   3e55c3e0..bebced90  main -> main
+[main e67c5e08] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   bebced90..e67c5e08  main -> main
+[main eb55e102] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e67c5e08..eb55e102  main -> main
+[main a1017a5c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   eb55e102..a1017a5c  main -> main
+[main 78cdc2c7] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a1017a5c..78cdc2c7  main -> main
+[main efb1afa0] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   78cdc2c7..efb1afa0  main -> main
+[main bc3b7ac2] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   efb1afa0..bc3b7ac2  main -> main
+[main 352f55c5] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   bc3b7ac2..352f55c5  main -> main
+[main 99d20bae] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   352f55c5..99d20bae  main -> main
+[main 5118f74d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   99d20bae..5118f74d  main -> main
+[main 5caf6038] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   5118f74d..5caf6038  main -> main
+[main d4fd5a09] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   5caf6038..d4fd5a09  main -> main
+[main 70e13beb] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   d4fd5a09..70e13beb  main -> main
+[main a81726fb] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   70e13beb..a81726fb  main -> main
+[main 52236513] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a81726fb..52236513  main -> main
+[main 229c0a1a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   52236513..229c0a1a  main -> main
+[main f7a9e728] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   229c0a1a..f7a9e728  main -> main
+[main 10bd410b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   f7a9e728..10bd410b  main -> main
+[main 05a3889b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   10bd410b..05a3889b  main -> main
+[main cf0ba715] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   05a3889b..cf0ba715  main -> main
+[main a057710f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   cf0ba715..a057710f  main -> main
+[main ea4f3181] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a057710f..ea4f3181  main -> main
+[main 6bc446a5] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ea4f3181..6bc446a5  main -> main
+[main ca20221b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   6bc446a5..ca20221b  main -> main
+[main 2a5a882b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ca20221b..2a5a882b  main -> main
+[main 189f3b27] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2a5a882b..189f3b27  main -> main
+[main effd401c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   189f3b27..effd401c  main -> main
+[main e4c5a444] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   effd401c..e4c5a444  main -> main
+[main 86077b19] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e4c5a444..86077b19  main -> main
+[main ca8ff365] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   86077b19..ca8ff365  main -> main
+[main 4f40c791] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ca8ff365..4f40c791  main -> main
+[main 2feda837] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   4f40c791..2feda837  main -> main
+[main 3a9b7303] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2feda837..3a9b7303  main -> main
+[main 31f8676e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   3a9b7303..31f8676e  main -> main
+[main 2ac6de6a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   31f8676e..2ac6de6a  main -> main
+[main 20897a81] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2ac6de6a..20897a81  main -> main
+[main 5d6401e6] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   20897a81..5d6401e6  main -> main
+[main 52b67aee] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   5d6401e6..52b67aee  main -> main
+[main 98102268] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   52b67aee..98102268  main -> main
+[main b7142ec9] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   98102268..b7142ec9  main -> main
+[main c7cbe10d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   b7142ec9..c7cbe10d  main -> main
+[main 4631ecba] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c7cbe10d..4631ecba  main -> main
+[main c53e7b7d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   4631ecba..c53e7b7d  main -> main
+[main 8abae85e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c53e7b7d..8abae85e  main -> main
+[main 5873fa6b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   8abae85e..5873fa6b  main -> main
+[main 39123d61] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   5873fa6b..39123d61  main -> main
+[main 082a70f1] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   39123d61..082a70f1  main -> main
+[main cb54948e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   082a70f1..cb54948e  main -> main
+[main 8668c838] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   cb54948e..8668c838  main -> main
+[main 7a7f0250] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   8668c838..7a7f0250  main -> main
+[main 2228c55c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   7a7f0250..2228c55c  main -> main
+[main 75bc13f4] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2228c55c..75bc13f4  main -> main
+[main b44de354] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   75bc13f4..b44de354  main -> main
+[main 4a05d268] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   b44de354..4a05d268  main -> main
+[main 0d3716c6] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   4a05d268..0d3716c6  main -> main
+[main 8de5033a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0d3716c6..8de5033a  main -> main
+[main 8938e451] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   8de5033a..8938e451  main -> main
+[main d22634f4] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   8938e451..d22634f4  main -> main
+[main d613346b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   d22634f4..d613346b  main -> main
+[main 64348b5e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   d613346b..64348b5e  main -> main
+[main 5b852c5f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   64348b5e..5b852c5f  main -> main
+[main 9a921b77] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   5b852c5f..9a921b77  main -> main
+[main fc8d16a4] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9a921b77..fc8d16a4  main -> main
+[main 044322ed] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   fc8d16a4..044322ed  main -> main
+[main 1cf20136] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   044322ed..1cf20136  main -> main
+[main 3709bde5] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1cf20136..3709bde5  main -> main
+[main db812a04] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   3709bde5..db812a04  main -> main
+[main bbef8401] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   db812a04..bbef8401  main -> main
+[main 951f414a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   bbef8401..951f414a  main -> main
+[main 48b3604c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   951f414a..48b3604c  main -> main
+[main db8dc5b0] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   48b3604c..db8dc5b0  main -> main
+[main e18f221e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   db8dc5b0..e18f221e  main -> main
+[main 172a5371] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e18f221e..172a5371  main -> main
+[main cfddfc4a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   172a5371..cfddfc4a  main -> main
+[main c155801f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   cfddfc4a..c155801f  main -> main
+[main 491984ff] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c155801f..491984ff  main -> main
+[main 1d03be7d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   491984ff..1d03be7d  main -> main
+[main df4231fb] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1d03be7d..df4231fb  main -> main
+[main 17c23024] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   df4231fb..17c23024  main -> main
+[main c203b2cd] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   17c23024..c203b2cd  main -> main
+[main 95fe21c1] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c203b2cd..95fe21c1  main -> main
+[main 4cafe37d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   95fe21c1..4cafe37d  main -> main
+[main 1f222c17] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   4cafe37d..1f222c17  main -> main
+[main c3515dda] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1f222c17..c3515dda  main -> main
+[main 2f2cf56e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c3515dda..2f2cf56e  main -> main
+[main c2cb02bb] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2f2cf56e..c2cb02bb  main -> main
+[main b230967f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c2cb02bb..b230967f  main -> main
+[main 31785260] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   b230967f..31785260  main -> main
+[main 57270096] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   31785260..57270096  main -> main
+[main 4c5bdfd7] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   57270096..4c5bdfd7  main -> main
+[main aed74cae] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   4c5bdfd7..aed74cae  main -> main
+[main 07713e40] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   aed74cae..07713e40  main -> main
+[main 35942347] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   07713e40..35942347  main -> main
+[main 0f57a46b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   35942347..0f57a46b  main -> main
+[main c8d58c33] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0f57a46b..c8d58c33  main -> main
+[main 6161c7c0] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c8d58c33..6161c7c0  main -> main
+[main a25c29a7] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   6161c7c0..a25c29a7  main -> main
+[main 374ed96d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a25c29a7..374ed96d  main -> main
+[main 2333ae61] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   374ed96d..2333ae61  main -> main
+[main 3739500b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2333ae61..3739500b  main -> main
+[main 0dccbe6b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   3739500b..0dccbe6b  main -> main
+[main c4c458bf] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0dccbe6b..c4c458bf  main -> main
+[main 34c26c58] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c4c458bf..34c26c58  main -> main
+[main 42718afc] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   34c26c58..42718afc  main -> main
+[main 795c5784] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   42718afc..795c5784  main -> main
+[main 524cba0a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   795c5784..524cba0a  main -> main
+[main ea2d0b45] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   524cba0a..ea2d0b45  main -> main
+[main 0ad20ddd] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ea2d0b45..0ad20ddd  main -> main
+[main 5826709c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0ad20ddd..5826709c  main -> main
+[main 6c9e55ce] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   5826709c..6c9e55ce  main -> main
+[main 9dbd6f02] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   6c9e55ce..9dbd6f02  main -> main
+[main 7b4ee605] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9dbd6f02..7b4ee605  main -> main
+[main 02e5ab53] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   7b4ee605..02e5ab53  main -> main
+[main 5dd7b60b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   02e5ab53..5dd7b60b  main -> main
+[main f3cd069a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   5dd7b60b..f3cd069a  main -> main
+[main d8ffb68d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   f3cd069a..d8ffb68d  main -> main
+[main eff054a0] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   d8ffb68d..eff054a0  main -> main
+[main ff1e305a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   eff054a0..ff1e305a  main -> main
+[main 502693ac] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ff1e305a..502693ac  main -> main
+[main b097d739] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   502693ac..b097d739  main -> main
+[main 6bdee3c3] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   b097d739..6bdee3c3  main -> main
+[main 598b304e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   6bdee3c3..598b304e  main -> main
+[main 38a4840b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   598b304e..38a4840b  main -> main
+[main 21207bc6] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   38a4840b..21207bc6  main -> main
+[main cb5365b8] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   21207bc6..cb5365b8  main -> main
+[main eb72a15c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   cb5365b8..eb72a15c  main -> main
+[main 4b82b135] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   eb72a15c..4b82b135  main -> main
+[main e23df919] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   4b82b135..e23df919  main -> main
+[main 0984232b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e23df919..0984232b  main -> main
+[main 30365551] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0984232b..30365551  main -> main
+[main beda1672] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   30365551..beda1672  main -> main
+[main de802a8d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   beda1672..de802a8d  main -> main
+[main 14b1bf33] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   de802a8d..14b1bf33  main -> main
+[main d23779af] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   14b1bf33..d23779af  main -> main
+[main 76b53f8e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   d23779af..76b53f8e  main -> main
+[main 50d9ab27] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   76b53f8e..50d9ab27  main -> main
+[main 850c72cf] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   50d9ab27..850c72cf  main -> main
+[main 195808fa] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   850c72cf..195808fa  main -> main
+[main d031d851] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   195808fa..d031d851  main -> main
+[main 46e8c65f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   d031d851..46e8c65f  main -> main
+[main 25153e6b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   46e8c65f..25153e6b  main -> main
+[main 3128c612] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   25153e6b..3128c612  main -> main
+[main 88d96982] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   3128c612..88d96982  main -> main
+[main 8291d0b8] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   88d96982..8291d0b8  main -> main
+[main 26f1314a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   8291d0b8..26f1314a  main -> main
+[main 35ea0926] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   26f1314a..35ea0926  main -> main
+[main 6dd0381f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   35ea0926..6dd0381f  main -> main
+[main 9f3a086e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   6dd0381f..9f3a086e  main -> main
+[main 9738a07e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9f3a086e..9738a07e  main -> main
+[main d59edf9d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9738a07e..d59edf9d  main -> main
+[main ab9f6b74] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   d59edf9d..ab9f6b74  main -> main
+[main f1b280df] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ab9f6b74..f1b280df  main -> main
+[main e8da69ca] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   f1b280df..e8da69ca  main -> main
+[main 05e99055] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e8da69ca..05e99055  main -> main
+[main fbd34ad4] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   05e99055..fbd34ad4  main -> main
+[main 669e7d9e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   fbd34ad4..669e7d9e  main -> main
+[main 00bf9adc] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   669e7d9e..00bf9adc  main -> main
+[main 7a075a7a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   00bf9adc..7a075a7a  main -> main
+[main c1cac675] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   7a075a7a..c1cac675  main -> main
+[main d695c6df] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c1cac675..d695c6df  main -> main
+[main 21e6b6eb] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   d695c6df..21e6b6eb  main -> main
+[main 1cc49888] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   21e6b6eb..1cc49888  main -> main
+[main 88f8f784] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1cc49888..88f8f784  main -> main
+[main 7883f18c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   88f8f784..7883f18c  main -> main
+[main 472d85fc] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   7883f18c..472d85fc  main -> main
+[main 11012dc0] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   472d85fc..11012dc0  main -> main
+[main 9fd0dc49] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   11012dc0..9fd0dc49  main -> main
+[main 0fb09fdb] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9fd0dc49..0fb09fdb  main -> main
+[main 341f2ba9] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0fb09fdb..341f2ba9  main -> main
+[main 0843fde3] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   341f2ba9..0843fde3  main -> main
+[main 0b2be5ff] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0843fde3..0b2be5ff  main -> main
+[main 630fe563] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0b2be5ff..630fe563  main -> main
+[main e97dcad4] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   630fe563..e97dcad4  main -> main
+[main cdb7ce28] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e97dcad4..cdb7ce28  main -> main
+[main 11da5ee3] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   cdb7ce28..11da5ee3  main -> main
+[main b0f35868] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   11da5ee3..b0f35868  main -> main
+[main 111ee7ed] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   b0f35868..111ee7ed  main -> main
+[main 8d0b859b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   111ee7ed..8d0b859b  main -> main
+[main 1a112ecf] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   8d0b859b..1a112ecf  main -> main
+[main 634a1095] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1a112ecf..634a1095  main -> main
+[main 74c29a29] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   634a1095..74c29a29  main -> main
+[main 417c07cc] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   74c29a29..417c07cc  main -> main
+[main 2029e1e5] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   417c07cc..2029e1e5  main -> main
+[main 43ad48e3] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2029e1e5..43ad48e3  main -> main
+[main b77b51ce] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   43ad48e3..b77b51ce  main -> main
+[main e958257c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   b77b51ce..e958257c  main -> main
+[main 10aa2d3d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e958257c..10aa2d3d  main -> main
+[main ce6b0ec8] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   10aa2d3d..ce6b0ec8  main -> main
+[main fdcbee3d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ce6b0ec8..fdcbee3d  main -> main
+[main 329a6480] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   fdcbee3d..329a6480  main -> main
+[main d65c9aa8] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   329a6480..d65c9aa8  main -> main
+[main 1ea4b755] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   d65c9aa8..1ea4b755  main -> main
+[main 25a5d25f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1ea4b755..25a5d25f  main -> main
+[main e42e6b04] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   25a5d25f..e42e6b04  main -> main
+[main 946e2746] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e42e6b04..946e2746  main -> main
+[main 14c5cd0c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   946e2746..14c5cd0c  main -> main
+[main 654b3b5c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   14c5cd0c..654b3b5c  main -> main
+[main 27f0817b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   654b3b5c..27f0817b  main -> main
+[main ada9c5c6] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   27f0817b..ada9c5c6  main -> main
+[main 3e594d50] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ada9c5c6..3e594d50  main -> main
+[main ce95daf8] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   3e594d50..ce95daf8  main -> main
+[main 34ae8181] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ce95daf8..34ae8181  main -> main
+[main 7ee14087] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   34ae8181..7ee14087  main -> main
+[main c9a76cbc] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   7ee14087..c9a76cbc  main -> main
+[main bb235e4a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c9a76cbc..bb235e4a  main -> main
+[main c3df0366] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   bb235e4a..c3df0366  main -> main
+[main 1d8ed2ad] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c3df0366..1d8ed2ad  main -> main
+[main bfad4ea4] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1d8ed2ad..bfad4ea4  main -> main
+[main aafe5733] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   bfad4ea4..aafe5733  main -> main
+[main b4e7bb0c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   aafe5733..b4e7bb0c  main -> main
+[main a219a4e3] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   b4e7bb0c..a219a4e3  main -> main
+[main a510cdef] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a219a4e3..a510cdef  main -> main
+[main 519b3f8a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a510cdef..519b3f8a  main -> main
+[main 6d2391b9] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   519b3f8a..6d2391b9  main -> main
+[main a73d7f3e] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   6d2391b9..a73d7f3e  main -> main
+[main 1c462839] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a73d7f3e..1c462839  main -> main
+[main 897c447f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1c462839..897c447f  main -> main
+[main 552a47b6] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   897c447f..552a47b6  main -> main
+[main 9865c3af] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   552a47b6..9865c3af  main -> main
+[main f1a55bfd] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9865c3af..f1a55bfd  main -> main
+[main bcb8c50c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   f1a55bfd..bcb8c50c  main -> main
+[main e9382ec4] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   bcb8c50c..e9382ec4  main -> main
+[main 9509a264] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e9382ec4..9509a264  main -> main
+[main dfb83aba] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9509a264..dfb83aba  main -> main
+[main e73eb85f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   dfb83aba..e73eb85f  main -> main
+[main 04ef05e8] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   e73eb85f..04ef05e8  main -> main
+[main 63efc46d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   04ef05e8..63efc46d  main -> main
+[main bb4a0f8c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   63efc46d..bb4a0f8c  main -> main
+[main a5b3f903] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   bb4a0f8c..a5b3f903  main -> main
+[main 2b782b71] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a5b3f903..2b782b71  main -> main
+[main 41467023] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2b782b71..41467023  main -> main
+[main 9c7f8b87] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   41467023..9c7f8b87  main -> main
+[main 1551818d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9c7f8b87..1551818d  main -> main
+[main 029bdc22] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1551818d..029bdc22  main -> main
+[main 5d944d73] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   029bdc22..5d944d73  main -> main
+[main ed21b0ac] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   5d944d73..ed21b0ac  main -> main
+[main 9a52bbd4] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ed21b0ac..9a52bbd4  main -> main
+[main 78cfacf9] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9a52bbd4..78cfacf9  main -> main
+[main bf1a9d4b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   78cfacf9..bf1a9d4b  main -> main
+[main a38af3ab] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   bf1a9d4b..a38af3ab  main -> main
+[main a60018d2] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a38af3ab..a60018d2  main -> main
+[main c09d1dee] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a60018d2..c09d1dee  main -> main
+[main 4ed61d80] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c09d1dee..4ed61d80  main -> main
+[main 049b59c9] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   4ed61d80..049b59c9  main -> main
+[main d0230481] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   049b59c9..d0230481  main -> main
+[main 0e8afda0] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   d0230481..0e8afda0  main -> main
+[main 18678c70] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0e8afda0..18678c70  main -> main
+[main 78a11746] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   18678c70..78a11746  main -> main
+[main f1ae89cc] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   78a11746..f1ae89cc  main -> main
+[main 1cb49662] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   f1ae89cc..1cb49662  main -> main
+[main 2486b3fd] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   1cb49662..2486b3fd  main -> main
+[main dc7542c8] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   2486b3fd..dc7542c8  main -> main
+[main 716c5d2f] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   dc7542c8..716c5d2f  main -> main
+[main 162129eb] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   716c5d2f..162129eb  main -> main
+[main c9fb8239] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   162129eb..c9fb8239  main -> main
+[main fa5c7164] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c9fb8239..fa5c7164  main -> main
+[main c4c4b1e8] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   fa5c7164..c4c4b1e8  main -> main
+[main f7d93a5d] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   c4c4b1e8..f7d93a5d  main -> main
+[main 9dc33c4a] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   f7d93a5d..9dc33c4a  main -> main
+[main 887fe8bc] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   9dc33c4a..887fe8bc  main -> main
+[main ac886dc0] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   887fe8bc..ac886dc0  main -> main
+[main 10088865] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   ac886dc0..10088865  main -> main
+[main 8be7a07c] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   10088865..8be7a07c  main -> main
+[main 0c5d6257] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   8be7a07c..0c5d6257  main -> main
+[main 516b156b] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   0c5d6257..516b156b  main -> main
+[main a3377036] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   516b156b..a3377036  main -> main
+[main 6a9e78f4] Imagen actualizada automáticamente
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+To https://github.com/lolcese/bgg_drive
+   a3377036..6a9e78f4  main -> main
+[main 9817db06] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   2a4ba611..9817db06  main -> main
+[main 240cb246] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   9817db06..240cb246  main -> main
+[main 5e1afd86] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   240cb246..5e1afd86  main -> main
+[main 019a97aa] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   5e1afd86..019a97aa  main -> main
+[main a7abf4b3] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   019a97aa..a7abf4b3  main -> main
+[main fdc31bcb] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   a7abf4b3..fdc31bcb  main -> main
+[main 26857bf9] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   fdc31bcb..26857bf9  main -> main
+[main e19640d6] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   26857bf9..e19640d6  main -> main
+[main 3e1ae9d2] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   e19640d6..3e1ae9d2  main -> main
+[main a66ee43d] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   3e1ae9d2..a66ee43d  main -> main
+[main 006efa85] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   a66ee43d..006efa85  main -> main
+[main f4c08c3b] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   006efa85..f4c08c3b  main -> main
+[main dc8cca4d] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   f4c08c3b..dc8cca4d  main -> main
+[main 1d3763a8] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   dc8cca4d..1d3763a8  main -> main
+[main c4631c34] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   1d3763a8..c4631c34  main -> main
+[main acd93b57] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   c4631c34..acd93b57  main -> main
+[main 30b2d7ae] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   acd93b57..30b2d7ae  main -> main
+[main be15ab0a] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   30b2d7ae..be15ab0a  main -> main
+[main c5a665f2] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   be15ab0a..c5a665f2  main -> main
+[main 8274c0f7] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   c5a665f2..8274c0f7  main -> main
+[main c2ed9656] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   8274c0f7..c2ed9656  main -> main
+[main 4f6a749c] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   c2ed9656..4f6a749c  main -> main
+[main 587e1c69] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   4f6a749c..587e1c69  main -> main
+[main f485c3fb] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   587e1c69..f485c3fb  main -> main
+[main 8ded7b8c] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   f485c3fb..8ded7b8c  main -> main
+[main ed43428f] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   8ded7b8c..ed43428f  main -> main
+[main 9f8cf6dc] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   ed43428f..9f8cf6dc  main -> main
+[main 23b3caa3] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   9f8cf6dc..23b3caa3  main -> main
+[main 45f80b6e] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   23b3caa3..45f80b6e  main -> main
+[main 8390e54e] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   45f80b6e..8390e54e  main -> main
+[main 67f37527] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   8390e54e..67f37527  main -> main
+[main f614ea84] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   67f37527..f614ea84  main -> main
+[main 82722f46] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   f614ea84..82722f46  main -> main
+[main 5ff3aea2] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   82722f46..5ff3aea2  main -> main
+[main 70ec5a40] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   5ff3aea2..70ec5a40  main -> main
+[main bd103d3f] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   70ec5a40..bd103d3f  main -> main
+[main de087565] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   bd103d3f..de087565  main -> main
+[main 45b25de7] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   de087565..45b25de7  main -> main
+[main 89790ca9] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   45b25de7..89790ca9  main -> main
+[main 71244d55] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   89790ca9..71244d55  main -> main
+[main f11f2379] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   71244d55..f11f2379  main -> main
+[main 6f2a9b5c] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   f11f2379..6f2a9b5c  main -> main
+[main 58705b40] Imagen actualizada automáticamente
+ 2 files changed, 1 insertion(+)
+To https://github.com/lolcese/bgg_drive
+   7b1738d9..58705b40  main -> main
